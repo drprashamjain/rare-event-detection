@@ -1,0 +1,22 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# Artifacts & data
+artifacts/
+*.pt
+*.png
+*.csv
+
+# Environments
+.venv/
+venv/
+env/
+
+# Tooling
+.optuna/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/

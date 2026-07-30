@@ -1,0 +1,6 @@
+torch>=2.0
+numpy>=1.23
+scikit-learn>=1.2
+optuna>=3.0
+matplotlib>=3.6
+pandas>=1.5
